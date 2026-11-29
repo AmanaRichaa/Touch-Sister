@@ -8,6 +8,13 @@
 !/.dazedtl/skills/*.md
 # END DazedTL portable translation settings
 
+# Unity native game files stay out of Git until git-scope selects the exact
+# reviewed patch files; the untranslated release is backed up separately.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+
 # BEGIN DazedTL Len project work
 # Len work, guidance, translation stores and QA artifacts stay local.
 # Runtime patch files are selected separately with git-scope.
@@ -28,9 +35,58 @@ logs/
 cache/
 # END DazedTL Len project work
 
-# Unity native game files stay out of Git until git-scope selects the exact
-# reviewed patch files; the untranslated release is backed up separately.
+# BEGIN DazedTL Len patch files
+# Only reviewed runtime patch files and repository metadata belong in Git.
 /*
-!/.gitignore
+!/BepInEx/
+/BepInEx/*
+!/TochSister_Data/
+/TochSister_Data/*
+!/BepInEx/core/
+/BepInEx/core/*
+!/BepInEx/plugins/
+/BepInEx/plugins/*
+!/BepInEx/plugins/TochSisterEN/
+/BepInEx/plugins/TochSisterEN/*
+!/.doorstop_version
 !/.gitattributes
+!/.gitignore
+!/BepInEx/core/0Harmony.dll
+!/BepInEx/core/0Harmony.xml
+!/BepInEx/core/0Harmony20.dll
+!/BepInEx/core/BepInEx.Harmony.dll
+!/BepInEx/core/BepInEx.Harmony.xml
+!/BepInEx/core/BepInEx.Preloader.dll
+!/BepInEx/core/BepInEx.Preloader.xml
+!/BepInEx/core/BepInEx.dll
+!/BepInEx/core/BepInEx.xml
+!/BepInEx/core/HarmonyXInterop.dll
+!/BepInEx/core/Mono.Cecil.Mdb.dll
+!/BepInEx/core/Mono.Cecil.Pdb.dll
+!/BepInEx/core/Mono.Cecil.Rocks.dll
+!/BepInEx/core/Mono.Cecil.dll
+!/BepInEx/core/MonoMod.RuntimeDetour.dll
+!/BepInEx/core/MonoMod.RuntimeDetour.xml
+!/BepInEx/core/MonoMod.Utils.dll
+!/BepInEx/core/MonoMod.Utils.xml
+!/BepInEx/plugins/TochSisterEN/TochSisterEN.dll
+!/BepInEx/plugins/TochSisterEN/code_strings.tsv
 !/README.md
+!/TochSister_Data/level0
+!/TochSister_Data/level1
+!/TochSister_Data/level10
+!/TochSister_Data/level11
+!/TochSister_Data/level12
+!/TochSister_Data/level13
+!/TochSister_Data/level2
+!/TochSister_Data/level3
+!/TochSister_Data/level4
+!/TochSister_Data/level5
+!/TochSister_Data/level6
+!/TochSister_Data/level7
+!/TochSister_Data/level8
+!/TochSister_Data/level9
+!/TochSister_Data/sharedassets0.assets
+!/doorstop_config.ini
+!/winhttp.dll
+# END DazedTL Len patch files

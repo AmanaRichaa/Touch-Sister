@@ -1,0 +1,154 @@
+# type	japanese	english  (\n \r \t \\ escaped)
+Bed_Sis_State	お尻の開発度Lv4以上	Anal Lv4+
+Bed_Sis_State	好感度45以上で開放	Aff. 45+
+C_TimeZonePosition	朝	Morning
+C_TimeZonePosition	昼	Noon
+C_TimeZonePosition	夕方	Evening
+C_TimeZonePosition	夜	Night
+C_TimeZonePosition	宿	Inn
+C_TimeZonePosition	教会_自室	Room
+C_TimeZonePosition	教会_礼拝堂	Chapel
+C_TimeZonePosition	教会_居住区	Qtrs.
+C_TimeZonePosition	教会_倉庫	Storage
+C_TimeZonePosition	教会_屋外	Outside
+C_TimeZonePosition	酒場	Tavern
+C_TimeZonePosition	鶏舎前	Coop
+Conf_TextManager_Sis	次の内容はどうしようか……\r\n	What should I go for next...\r\n
+Conf_TextManager_Sis	次はどうしてもらおうか……	What should I have her do next...
+Home_BedSelectSub	呼び出し	Call
+Home_ChickenEventSub	羽	 birds
+Home_ChurchPurchaseText	商人\n「ん？今週はもう他の仕入れ先を指定してるな。\n同じ週に2回変更することはできないから、また来週来てくれ」	Merchant\n"Hm? You've already picked a different supplier this week. You can't change\ntwice in the same week, so come back next week."
+Home_ChurchPurchaseText	商人\n「ちなみに今週は……、\n仕入れ先を変えていないから、いつも通りの報酬になる見込みだ」	Merchant\n"By the way, this week...\nyou haven't changed suppliers, so your pay should be the usual amount."
+Home_ChurchPurchaseText	商人\n「ちなみに今週は……、\n仕入れの状況的に通常より高い価格で仕入れるから、報酬はいつもの\n半額程度になるだろうな」	Merchant\n"By the way, this week...\ngiven the supply situation, we'll be buying at higher prices than usual, so\nyour pay will probably be about half the usual."
+Home_ChurchPurchaseText	商人\n「ちなみに今週は……、\n仕入れの状況的に少し割高な価格で仕入れるから、8割くらいの\n報酬になるだろうな」	Merchant\n"By the way, this week...\ngiven the supply situation, we'll be buying at slightly inflated prices, so your\npay will probably be about 80%."
+Home_ChurchPurchaseText	商人\n「ちなみに今週は……、\n仕入れの状況的に今は少し割安な価格で仕入れるぶん、通常報酬の\n2割増になるだろうな」	Merchant\n"By the way, this week...\ngiven the supply situation, we'll be buying a little cheaper right now, so your\npay should be 20% above normal."
+Home_ChurchPurchaseText	商人\n「ちなみに今週は……、\n仕入れの状況的には通常と比べて安い時に仕入れるから、報酬はいつもの\n5割増になるだろうな」	Merchant\n"By the way, this week...\ngiven the supply situation, we'll be buying while prices are lower than usual,\nso your pay should be 50% above the usual."
+Home_ChurchPurchaseText	商人\n「いいか？ 今紹介できる仕入れ先は……」	Merchant\n"Listen up. The suppliers I can introduce you to right now are..."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は倍の価格で仕入れることができるぞ」	Merchant\n"Given the supply situation, right now you'd be buying at double the price."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は通常の半分の報酬になりそうだ」	Merchant\n"Given the supply situation, it looks like you'd get half your usual pay right\nnow."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常より高い価格で仕入れることになるな」	Merchant\n"Given the supply situation, you'd be buying at higher prices than usual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬と比べて半額くらいの報酬になることが\n見込めるな」	Merchant\n"Given the supply situation, you can expect about half your usual pay."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬の半額になるだろうな」	Merchant\n"Given the supply situation, your pay would probably be half the usual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は少し割高な価格で仕入れることができるぞ」	Merchant\n"Given the supply situation, right now you'd be buying at slightly inflated\nprices."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は通常より少ない報酬になりそうだ」	Merchant\n"Given the supply situation, it looks like you'd get less pay than usual right\nnow."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常より少し高い価格で仕入れることになるな」	Merchant\n"Given the supply situation, you'd be buying at slightly higher prices than\nusual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬と比べて8割くらいの報酬になることが\n見込めるな」	Merchant\n"Given the supply situation, you can expect about 80% of your usual pay."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬の2割減になるだろうな」	Merchant\n"Given the supply situation, your pay would probably be 20% below usual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は少し割安な価格で仕入れることができるぞ」	Merchant\n"Given the supply situation, right now you can buy at slightly discounted\nprices."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は通常より少し多い報酬になりそうだ」	Merchant\n"Given the supply situation, it looks like you'd get a bit more pay than usual\nright now."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常より少し安い価格で仕入れることになるな」	Merchant\n"Given the supply situation, you'd be buying at slightly lower prices than\nusual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬と比べて2割くらいの追加報酬になることが\n見込めるな」	Merchant\n"Given the supply situation, you can expect about a 20% bonus on top of\nyour usual pay."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬の2割増になるだろうな」	Merchant\n"Given the supply situation, your pay would probably be 20% above usual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は割安な価格で仕入れることができるぞ」	Merchant\n"Given the supply situation, right now you can buy at discounted prices."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的に今は通常より多い報酬になりそうだ」	Merchant\n"Given the supply situation, it looks like you'd get more pay than usual right\nnow."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常より安い価格で仕入れることになるな」	Merchant\n"Given the supply situation, you'd be buying at lower prices than usual."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬と比べて5割くらいの追加報酬になることが\n見込めるな」	Merchant\n"Given the supply situation, you can expect about a 50% bonus on top of\nyour usual pay."
+Home_ChurchPurchaseText	商人\n「仕入れの状況的には通常報酬の5割増になるだろうな」	Merchant\n"Given the supply situation, your pay would probably be 50% above usual."
+Home_ChurchPurchaseText	商人\n「どうする？今週はこの仕入れ先に変更するか？」	Merchant\n"So what'll it be? Switch to this supplier for this week?"
+Home_DataSubSis	日	 Days
+Home_DataSubSis	0日	0 Days
+Home_DataSubSis	月曜	Mon
+Home_DataSubSis	火曜	Tue
+Home_DataSubSis	水曜	Wed
+Home_DataSubSis	木曜	Thu
+Home_DataSubSis	金曜	Fri
+Home_DataSubSis	祝日	Holiday
+Home_DataSubSis	宿	Inn
+Home_DataSubSis	協会_自室	Church_My Room
+Home_DataSubSis	協会_礼拝堂	Church_Chapel
+Home_DataSubSis	協会_居住区	Church_Quarters
+Home_DataSubSis	協会_倉庫	Church_Storage
+Home_DataSubSis	協会_屋外	Church_Outside
+Home_DataSubSis	酒場	Tavern
+Home_DataSubSis	鶏舎前	Coop
+Home_DataSubSis	朝	Morning
+Home_DataSubSis	昼	Noon
+Home_DataSubSis	夕	Evening
+Home_DataSubSis	夜	Night
+Home_SPlanSub	このプランに行動力を使用する必要はありません	No need to use Action Points on this plan.
+Home_SPlanSub	プラン状態改善に必要な行動力 : 	Action Points needed to improve plan status : 
+Home_SPlanSub	アイテム【事業プラン】\nを所持していません	You don't have the\n【Business Plan】 item.
+Home_SPlanSub	アイテムを使用して\n事業プランを作成	Use an item to\ncreate a Business Plan
+Home_SalarySub	悪い	Bad
+Home_SalarySub	普通	Neutral
+Home_SalarySub	良好	Good
+Home_SisBunyManager	見せられるものを持っていない	I don't have anything I can show.
+Home_SisCharaTalkEffect	開発 +	Dev +
+Home_SisCharaTalkManager	行動力が足りないようだ	I don't seem to have enough Action Points.
+Home_SisCharaTalkManager	それをするには挿入したプラグが邪魔だ、\n先にプラグを引き抜こう	The inserted plug is in the way of that.\nI should pull the plug out first.
+Home_SisCharaTalkManager	それをするには挿入したパールが邪魔だ、\n先にパールを選んで引き抜こう	The inserted beads are in the way of that.\nI should select the beads and pull them out first.
+Home_SisCharaTalkManager	手持ちのタマゴがもう無い\n（時間帯変更時に回復）	I'm out of eggs.\n(Restocks when the time of day changes)
+Home_SisCharaTalkManager	お尻の開発度が足りないようだ	Her butt doesn't seem developed enough.
+Home_SisCharaTalkManager	今日はすでに彼女を説得済みだ	I've already persuaded her today.
+Home_SisCharaTalkManager	現状の関係なら、もう彼女に説得の必要はないだろう	Given where things stand between us, there's no need to persuade her anymore.
+Home_SisCharaTalkManager	行動力を2つ消費して仲裁を頼みますか？	Spend 2 Action Points to ask her to mediate?
+Home_SisCharaTalkManager	行動力が足りないようだ\n必要行動力:2つ	I don't seem to have enough Action Points.\nRequired AP: 2
+Home_SisCharaTalkManager	すでに仲裁を頼んでいる\n彼女を信じてもう少し待とう。	I've already asked her to mediate.\nI'll trust her and wait a little longer.
+Home_SisCharaTalkManager	今はやめておこう	Better not right now.
+Home_SisCharaTalkManager	このアイテムを渡しますか？	Give her this item?
+Home_SisCharaTalkManager	今日はすでにこのアイテムを使用済みだ	I've already used this item today.
+Home_SisCharaTalkSub	プラグ	Plug
+Home_SisCharaTalkSub	？？？	???
+Home_SisCharaTalkSub	パール	Beads
+Home_SisCharaTalkSub	アナルエッグ	Anal Egg
+Home_SisCharaTalkSub	成功率_100%	Success: 100%
+Home_SisCharaTalkSub	成功率_	Success: 
+Home_SisCharaTalkSub	胸	Breasts
+Home_SisCharaTalkSub	乳首	Nipples
+Home_SisCharaTalkSub	淫紋見せ	Show Crest
+Home_SisCharaTalkSub	淫紋おさわり	Touch Crest
+Home_SisState_1	・	• 
+Home_SisState_1	自慰　H50orE70	Masturb. H50orE70
+Home_SisState_1	性処理係	Sex Relief Duty
+Home_SisState_1	好意	Fond
+Home_SisState_1	友好	Friendly
+Home_SisState_1	普通	Neutral
+Home_SisState_1	苦手	Wary
+Home_SisState_1	回	x
+Home_SisState_1	自慰　H45orE60	Masturb. H45orE60
+Home_SisState_B	・	• 
+Home_SisState_B	回	x
+Home_State_C	？？？日目	Day ???
+Home_State_C	本日最終日	Last Day
+Home_State_C	残り	Left: 
+Home_State_C	日	 Days
+Home_State_C	月曜日	Mon
+Home_State_C	火曜日	Tue
+Home_State_C	水曜日	Wed
+Home_State_C	木曜日	Thu
+Home_State_C	金曜日	Fri
+Home_State_C	祝 日	Holiday
+Home_State_C	朝	Morning
+Home_State_C	昼	Noon
+Home_State_C	夕方	Evening
+Home_State_C	夜	Night
+Home_State_C	宿	Inn
+Home_State_C	教会_自室	Room
+Home_State_C	教会_礼拝堂	Chapel
+Home_State_C	教会_居住区	Qtrs.
+Home_State_C	教会_倉庫	Storage
+Home_State_C	教会_屋外	Outside
+Home_State_C	酒 場	Tavern
+Home_State_C	鶏舎前	Coop
+Home_State_C	無し	None
+Home_State_C	悪い	Bad
+Home_State_C	普通	Neutral
+Home_State_C	良好	Good
+Home_ToilletEventSelectSub	-プラグ引き抜き -	- Pull Out Plug -
+Home_ToilletEventSelectSub	-アナルエッグ排出 -	- Expel Anal Eggs -
+OpEnd_EndSelectWinManager	アリシアのこと	About Alicia
+OpEnd_EndSelectWinManager	リーシャのこと	About Lisha
+OpEnd_EndSelectWinManager	まさかのバニーガール	Bunny Girl, of All People
+T_FixedAreaManager	- 固 定 -	- LOCKED -
+T_FixedAreaManager	マウスを範囲内に移動	Move the mouse into the area
+T_FixedAreaManager	- 固定中 -	- Locked -
+T_FixedAreaManager	範囲内クリックで解除	Click inside to release
+T_SisState_1	発情	In Heat
+T_SisState_1	普通	Neutral
+T_SisState_1	拒絶	Rejection
+T_SisState_1	嫌悪	Disgust
+T_SisState_1	性処理係	Sex Relief Duty
+T_SisState_1	好意	Fond
+T_SisState_1	友好	Friendly
+T_SisState_1	苦手	Wary
+Title_SceneManager_Sis	さん	-san
