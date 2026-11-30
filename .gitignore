@@ -40,8 +40,6 @@ cache/
 /*
 !/BepInEx/
 /BepInEx/*
-!/TochSister_Data/
-/TochSister_Data/*
 !/BepInEx/core/
 /BepInEx/core/*
 !/BepInEx/plugins/
@@ -72,21 +70,6 @@ cache/
 !/BepInEx/plugins/TochSisterEN/TochSisterEN.dll
 !/BepInEx/plugins/TochSisterEN/code_strings.tsv
 !/README.md
-!/TochSister_Data/level0
-!/TochSister_Data/level1
-!/TochSister_Data/level10
-!/TochSister_Data/level11
-!/TochSister_Data/level12
-!/TochSister_Data/level13
-!/TochSister_Data/level2
-!/TochSister_Data/level3
-!/TochSister_Data/level4
-!/TochSister_Data/level5
-!/TochSister_Data/level6
-!/TochSister_Data/level7
-!/TochSister_Data/level8
-!/TochSister_Data/level9
-!/TochSister_Data/sharedassets0.assets
 !/doorstop_config.ini
 !/winhttp.dll
 # END DazedTL Len patch files
