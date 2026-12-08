@@ -54,11 +54,11 @@ Home_DataSubSis	木曜	Thu
 Home_DataSubSis	金曜	Fri
 Home_DataSubSis	祝日	Holiday
 Home_DataSubSis	宿	Inn
-Home_DataSubSis	協会_自室	Church_My Room
-Home_DataSubSis	協会_礼拝堂	Church_Chapel
-Home_DataSubSis	協会_居住区	Church_Quarters
-Home_DataSubSis	協会_倉庫	Church_Storage
-Home_DataSubSis	協会_屋外	Church_Outside
+Home_DataSubSis	教会_自室	Church_My Room
+Home_DataSubSis	教会_礼拝堂	Church_Chapel
+Home_DataSubSis	教会_居住区	Church_Quarters
+Home_DataSubSis	教会_倉庫	Church_Storage
+Home_DataSubSis	教会_屋外	Church_Outside
 Home_DataSubSis	酒場	Tavern
 Home_DataSubSis	鶏舎前	Coop
 Home_DataSubSis	朝	Morning
