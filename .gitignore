@@ -69,6 +69,8 @@ cache/
 !/BepInEx/core/MonoMod.Utils.xml
 !/BepInEx/plugins/TochSisterEN/TochSisterEN.dll
 !/BepInEx/plugins/TochSisterEN/code_strings.tsv
+!/BepInEx/plugins/TochSisterEN/scene_patch.tsv
+!/BepInEx/plugins/TochSisterEN/title_b.bc3
 !/README.md
 !/doorstop_config.ini
 !/winhttp.dll
